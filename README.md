@@ -14,7 +14,7 @@
 <td><h3><a href="https://github.com/rabbitmjh/LastOutpost-CppMigration">Last Outpost</a></h3>TPS 싱글플레이 웨이브 디펜스<br><sub>Unreal Engine · C++ · 1인 개발</sub><br><br>전투 · 몬스터 AI · 웨이브 · 오브젝트 풀 · C++ 이식</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Charge-Evolution-Battle-on-Earth/Client"><img src="https://github.com/Charge-Evolution-Battle-on-Earth/Client/assets/110733523/0a55d648-7984-44b7-941a-57c3a2cf2b2c" alt="CEBE" width="320"></a></td>
+<td><a href="https://github.com/Charge-Evolution-Battle-on-Earth/Client"><img src="assets/charge.jpg" alt="CEBE" width="320"></a></td>
 <td><h3><a href="https://github.com/Charge-Evolution-Battle-on-Earth/Client">Charge! Evolution Battle on Earth (CEBE)</a></h3>멀티플레이 턴제 전투 게임<br><sub>Unity · C# · 3인 팀</sub><br><br>클라이언트 담당 · HTTP · WebSocket</td>
 </tr>
 </table>
