@@ -1,11 +1,21 @@
 ## Projects
 
-| Project | Engine / Language |
-| :--- | :--- |
-| [The Last Message](https://github.com/danger10043/TheLastMessage) — 사이드뷰 메트로배니아 | Unreal Engine · C++ |
-| [Last Outpost](https://github.com/rabbitmjh/LastOutpost-CppMigration) — TPS 생존 게임 및 C++ 마이그레이션 | Unreal Engine · C++ |
-| [ChuChuSearch](https://github.com/ChuChuSearch/ue5-chuchusearch-hideandseek) — 멀티플레이 사물 빙의 숨바꼭질 | Unreal Engine · C++ |
-| [Charge! Evolution Battle on Earth](https://github.com/Charge-Evolution-Battle-on-Earth/Client) — 게임 클라이언트 | Unity · C# |
+<table>
+<tr>
+<td width="38%"><a href="https://github.com/danger10043/TheLastMessage"><img src="assets/last-message.jpg" alt="The Last Message" width="320"></a></td>
+<td><h3><a href="https://github.com/danger10043/TheLastMessage">The Last Message</a></h3>2.5D 메트로배니아 액션 퍼즐<br><sub>Unreal Engine · C++ · 5인 팀</sub><br><br>플레이어 전투 · 그래플링 훅 · 체크포인트 · UI · 사운드</td>
+</tr>
+<tr>
+<td><a href="https://github.com/ChuChuSearch/ue5-chuchusearch-hideandseek"><img src="assets/chuchusearch.jpg" alt="ChuChuSearch" width="320"></a></td>
+<td><h3><a href="https://github.com/ChuChuSearch/ue5-chuchusearch-hideandseek">ChuChuSearch</a></h3>3D 멀티플레이 사물 빙의 숨바꼭질<br><sub>Unreal Engine · C++ · 3인 팀</sub><br><br>프로그래밍 전담 · 네트워크 · C++ UMG</td>
+</tr>
+<tr>
+<td><a href="https://github.com/rabbitmjh/LastOutpost-CppMigration"><img src="https://raw.githubusercontent.com/rabbitmjh/LastOutpost-CppMigration/main/Content/Blueprints/UI/StartMap/StartImage_1920x1080.png" alt="Last Outpost" width="320"></a></td>
+<td><h3><a href="https://github.com/rabbitmjh/LastOutpost-CppMigration">Last Outpost</a></h3>TPS 싱글플레이 웨이브 디펜스<br><sub>Unreal Engine · C++ · 1인 개발</sub><br><br>전투 · 몬스터 AI · 웨이브 · 오브젝트 풀 · C++ 이식</td>
+</tr>
+</table>
+
+**[Charge! Evolution Battle on Earth](https://github.com/Charge-Evolution-Battle-on-Earth/Client)** · Unity · C#
 
 ## Problem Solving
 
